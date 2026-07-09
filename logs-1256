@@ -1,0 +1,270 @@
+Running Gradle task 'assembleDebug'...                             56.9s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...           8.0s
+I/FlutterActivityAndFragmentDelegate(26778): If you are attempting to set --enable-dart-profiling via Intent extras to launch a Flutter component outside of using the Flutter CLI, note that support for setting engine flags on Android via Intent will soon be dropped; see https://github.com/flutter/flutter/issues/180686 for more information on this breaking change. To migrate, set --enable-dart-profiling or any other flags specified via Intent extras on the command line instead or see https://github.com/flutter/flutter/blob/main/docs/engine/Flutter-Android-Engine-Flags.md for alternative methods.
+D/FlutterJNI(26778): Beginning load of flutter...
+D/FlutterJNI(26778): flutter (null) was loaded normally!
+I/flutter (26778): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+W/FlutterJNI(26778): FlutterJNI.loadLibrary called more than once
+D/FlutterJNI(26778): Beginning load of flutter...
+D/FlutterJNI(26778): flutter (null) was loaded normally!
+W/FlutterJNI(26778): FlutterJNI.prefetchDefaultFontManager called more than once
+W/FlutterJNI(26778): FlutterJNI.init called more than once
+D/FlutterRenderer(26778): Width is zero. 0,0
+Syncing files to device SM M356B...                                 91ms
+I/mple.gemma_chat(26778): Waiting for a blocking GC ProfileSaver
+I/mple.gemma_chat(26778): Background concurrent mark compact GC freed 7103KB AllocSpace bytes, 8(196KB) LOS objects, 89% free, 2779KB/26MB, paused 2.741ms,8.690ms total 127.012ms
+I/mple.gemma_chat(26778): WaitForGcToComplete blocked ProfileSaver on Background for 117.031ms
+I/flutter (26778): [ModelManager] restored active inference model: gemma-4-E2B-it.litertlm
+I/flutter (26778): UnifiedModelManager initialized successfully
+I/flutter (26778): ℹ️  Model already installed: gemma-4-E2B-it.litertlm (skipping download)
+I/flutter (26778): ✅ Set active inference model: gemma-4-E2B-it
+I/flutter (26778): ✅ Inference model installed and set as active: gemma-4-E2B-it
+I/flutter (26778): Model installed, getting active model...
+I/flutter (26778): UnifiedModelManager: Model gemma-4-E2B-it installed: true
+I/VRI[MainActivity]@280cb17(26778): stopped(true) old = false
+D/VRI[MainActivity]@280cb17(26778): WindowStopped on com.example.gemma_chat/com.example.gemma_chat.MainActivity set to true
+D/HWUI    (26778): CacheManager::trimMemory(20)
+D/SurfaceView(26778): 214510864 updateSurface: has no frame
+I/flutter (26778): UnifiedModelManager: Model gemma-4-E2B-it installed: true
+D/HWUI    (26778): HWUI - treat SMPTE_170M as sRGB
+I/flutter (26778): Using unified model file: /data/user/0/com.example.gemma_chat/app_flutter/gemma-4-E2B-it.litertlm
+E/flutter (26778): [ERROR:flutter/runtime/dart_vm_initializer.cc(40)] Unhandled Exception: Bad state: No inference engine can handle this model (ModelFileType.task). Add the engine package to pubspec.yaml and pass it in inferenceEngines: of FlutterGemma.initialize(...). Registered engines: .
+E/flutter (26778): #0      FlutterGemmaMobile.createModel (package:flutter_gemma/mobile/flutter_gemma_mobile.dart:173:9)
+E/flutter (26778): <asynchronous suspension>
+E/flutter (26778): #1      FlutterGemma.getActiveModel (package:flutter_gemma/core/api/flutter_gemma.dart:341:12)
+E/flutter (26778): <asynchronous suspension>
+E/flutter (26778): #2      _ChatScreenState._setup (package:gemma_chat/main.dart:58:17)
+E/flutter (26778): <asynchronous suspension>
+E/flutter (26778): 
+E/flutter (26778): [ERROR:flutter/runtime/dart_vm_initializer.cc(40)] Unhandled Exception: Bad state: No inference engine can handle this model (ModelFileType.task). Add the engine package to pubspec.yaml and pass it in inferenceEngines: of FlutterGemma.initialize(...). Registered engines: .
+E/flutter (26778): #0      FlutterGemmaMobile.createModel (package:flutter_gemma/mobile/flutter_gemma_mobile.dart:173:9)
+E/flutter (26778): <asynchronous suspension>
+E/flutter (26778): #1      FlutterGemma.getActiveModel (package:flutter_gemma/core/api/flutter_gemma.dart:341:12)
+E/flutter (26778): <asynchronous suspension>
+E/flutter (26778): #2      _ChatScreenState._setup (package:gemma_chat/main.dart:58:17)
+E/flutter (26778): <asynchronous suspension>
+E/flutter (26778): 
+I/IDS_TAG (26778): Closing IDS observe window
+I/IDS_TAG (26778): Getting Shared Preference for android.app.Application@b6fd9e4 uid = 10258
+I/IDS_TAG (26778): IDS count updated to 1 for android.app.Application@b6fd9e4
+D/WindowOnBackDispatcher(26778): setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@47a747a
+I/WindowExtensionsImpl(26778): Initializing Window Extensions, vendor API level=9, activity embedding enabled=true
+I/SV[214510864 MainActivity](26778): onWindowVisibilityChanged(4) false io.flutter.embedding.android.FlutterSurfaceView{cc92d10 G.E...... ......I. 0,0-0,0} of VRI[MainActivity]@280cb17
+D/SurfaceView(26778): 214510864 updateSurface: has no frame
+D/VRI[MainActivity]@280cb17(26778): WindowInsets changed: 1080x2340 statusBars:[0,100,0,0] mandatorySystemGestures:[0,123,0,135]
+D/FlutterRenderer(26778): Width is zero. 0,0
+I/InsetsController(26778): onStateChanged: host=com.example.gemma_chat/com.example.gemma_chat.MainActivity, from=android.view.ViewRootImpl.onInsetsStateChanged:3038, state=InsetsState: {mDisplayFrame=Rect(0, 0 - 1080, 2340), mDisplayCutout=DisplayCutout{insets=Rect(0, 89 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(507, 23 - 573, 89), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2340 physicalDisplayWidth=1080 physicalDisplayHeight=2340 density={2.8125} cutoutSpec={M 0,0 M 0,8.177777777777778 a 11.73333333333333,11.73333333333333 0 1,0 0,23.46666666666667 a 11.73333333333333,11.733333333333330 1,0 0,-23.46666666666667 Z @dp} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=101, center=Point(101, 101)}, RoundedCorner{position=TopRight, radius=101, center=Point(979, 101)}, RoundedCorner{position=BottomRight, radius=101, center=Point(979, 2239)}, RoundedCorner{position=BottomLeft, radius=101, center=Point(101, 2239)}]}  mRoundedCornerFrame=Rect(0, 0 - 1080, 2340), mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(956, 0 - 1080, 100) rotation=0}, mDisplayShape=DisplayShape{ spec=-311912193 displayWidth=1080 displayHeight=2340 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}, mSources= { InsetsSource: {3 mType=ime mFrame=[0,0][0,0] mAttachedInsets=null mVisible=false mFlags=INVALID mSideHint=NONE mBoundingRects=null}, InsetsSource: {27 mType=displayCutout mFrame=[0,0][1080,89] mAttachedInsets=null mVisible=true mFlags= mSideHint=TOPmBoundingRects=null}, InsetsSource: {c4e0001 mType=navigationBars mFrame=[0,2205][1080,2340] mAttachedInsets=null mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {c4e0004 mType=systemGestures mFrame=[0,0][0,0] mAttachedInsets=null mVisible=true mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {c4e0005 mType=mandatorySystemGestures mFrame=[0,2205][1080,2340] mAttachedInsets=null mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {c4e0006 mType=tappableElement mFrame=[0,2205][1080,2340] mAttachedInsets=null mVisible=true mFlags= mSideHint=BOTTOM mBoundingRects=null}, InsetsSource: {c4e0024 mType=systemGestures mFrame=[0,0][0,0] mAttachedInsets=null mVisible=true mFlags= mSideHint=NONE mBoundingRects=null}, InsetsSource: {58220000 mType=statusBars mFrame=[0,0][1080,100] mAttachedInsets=null mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {58220005 mType=mandatorySystemGestures mFrame=[0,0][1080,123] mAttachedInsets=null mVisible=true mFlags= mSideHint=TOP mBoundingRects=null}, InsetsSource: {58220006 mType=tappableElement mFrame=[0,0][1080,100] mAttachedInsets=null mVisible=true mFlags= mSideHint=TOP mBoundingRects=null} }
+I/VRI[MainActivity]@280cb17(26778): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(0,0)4 dur=4 res=0x0 s={false 0x0} ch=false seqId=0
+I/VRI[MainActivity]@280cb17(26778): performConfigurationChange setNightDimText nightDimLevel=0
+D/VRI[MainActivity]@280cb17(26778): WindowInsets changed: navigationBars:[0,0,0,135] 
+D/FlutterRenderer(26778): Width is zero. 0,0
+D/SurfaceView(26778): 214510864 updateSurface: has no frame
+D/VRI[MainActivity]@280cb17(26778): Not drawing due to not visible. Reason=View.INVISIBLE
+D/HWUI    (26778): CacheManager::trimMemory(20)
+I/VRI[MainActivity]@280cb17(26778): handleAppVisibility mAppVisible = true visible = false
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=3 newDisplayState=2
+D/ProfileInstaller(26778): Installing profile for com.example.gemma_chat
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=2
+I/VRI[MainActivity]@280cb17(26778): handleAppVisibility mAppVisible = false visible = true
+I/VRI[MainActivity]@280cb17(26778): stopped(false) old = true
+D/VRI[MainActivity]@280cb17(26778): WindowStopped on com.example.gemma_chat/com.example.gemma_chat.MainActivity set to false
+D/SurfaceView(26778): 214510864 updateSurface: has no frame
+I/VRI[MainActivity]@280cb17(26778): handleResized, frames=ClientWindowFrames{frame=[0,0][1080,2340] display=[0,0][1080,2340] parentFrame=[0,0][0,0]} displayId=0 dragResizing=false compatScale=1.0 frameChanged=false attachedFrameChanged=false configChanged=false displayChanged=false compatScaleChanged=false dragResizingChanged=false
+I/VRI[MainActivity]@280cb17(26778): handleResized mSyncSeqId = 0
+D/VRI[MainActivity]@280cb17(26778): reportNextDraw android.view.ViewRootImpl.handleResized:2995 android.view.ViewRootImpl.-$$Nest$mhandleResized:0 android.view.ViewRootImpl$W.resized:14200 android.app.servertransaction.WindowStateResizeItem.execute:81 android.app.servertransaction.WindowStateTransactionItem.execute:62
+I/VRI[MainActivity]@280cb17(26778): handleResized, frames=ClientWindowFrames{frame=[0,0][1080,2340] display=[0,0][1080,2340] parentFrame=[0,0][0,0]} displayId=0 dragResizing=false compatScale=1.0 frameChanged=false attachedFrameChanged=false configChanged=false displayChanged=false compatScaleChanged=false dragResizingChanged=false
+I/VRI[MainActivity]@280cb17(26778): handleResized mSyncSeqId = 0
+D/VRI[MainActivity]@280cb17(26778): reportNextDraw android.view.ViewRootImpl.handleResized:2995 android.view.ViewRootImpl.-$$Nest$mhandleResized:0 android.view.ViewRootImpl$W.resized:14200 android.app.servertransaction.WindowStateResizeItem.execute:81 android.app.servertransaction.WindowStateTransactionItem.execute:62
+I/mple.gemma_chat(26778): Compiler allocated 5321KB to compile void android.view.ViewRootImpl.performTraversals()
+I/SV[214510864 MainActivity](26778): onWindowVisibilityChanged(0) true io.flutter.embedding.android.FlutterSurfaceView{cc92d10 V.E...... ......I. 0,0-0,0} of VRI[MainActivity]@280cb17
+D/SurfaceView(26778): 214510864 updateSurface: has no frame
+W/libc    (26778): Access denied finding property "vendor.perf.ems.egg"
+I/BLASTBufferQueue_Java(26778): new BLASTBufferQueue, mName= VRI[MainActivity]@280cb17 mNativeObject= 0xb400006f6748c6b0 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3603 android.view.ViewRootImpl.relayoutWindow:11813 android.view.ViewRootImpl.performTraversals:4840 android.view.ViewRootImpl.doTraversal:3959 android.view.ViewRootImpl$TraversalRunnable.run:13034 android.view.Choreographer$CallbackRecord.run:1961 android.view.Choreographer$CallbackRecord.run:1970 android.view.Choreographer.doCallbacks:1423 android.view.Choreographer.doFrame:1348 android.view.Choreographer$FrameDisplayEventReceiver.run:1930
+I/BLASTBufferQueue_Java(26778): update, w= 1080 h= 2340 mName = VRI[MainActivity]@280cb17 mNativeObject= 0xb400006f6748c6b0 sc.mNativeObject= 0xb400006f27445610 format= -3 caller= android.view.ViewRootImpl.updateBlastSurfaceIfNeeded:3608 android.view.ViewRootImpl.relayoutWindow:11813 android.view.ViewRootImpl.performTraversals:4840 android.view.ViewRootImpl.doTraversal:3959 android.view.ViewRootImpl$TraversalRunnable.run:13034 android.view.Choreographer$CallbackRecord.run:1961
+W/libc    (26778): Access denied finding property "vendor.perf.ems.egg"
+I/VRI[MainActivity]@280cb17(26778): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)0 dur=9 res=0x3 s={true 0xb400006e674c2b00} ch=trueseqId=0
+D/FlutterRenderer(26778): Width is zero. 0,0
+D/VRI[MainActivity]@280cb17(26778): mThreadedRenderer.initialize() mSurface={isValid=true 0xb400006e674c2b00} hwInitialized=true
+D/FlutterJNI(26778): Sending viewport metrics to the engine.
+D/SurfaceView(26778): 214510864 updateSurface: has no frame
+I/SV[214510864 MainActivity](26778): windowStopped(false) true io.flutter.embedding.android.FlutterSurfaceView{cc92d10 V.E...... ......ID 0,0-1080,2340} of VRI[MainActivity]@280cb17
+D/SurfaceView(26778): 214510864 updateSurface: has no frame
+D/VRI[MainActivity]@280cb17(26778): reportNextDraw android.view.ViewRootImpl.performTraversals:5507 android.view.ViewRootImpl.doTraversal:3959 android.view.ViewRootImpl$TraversalRunnable.run:13034 android.view.Choreographer$CallbackRecord.run:1961 android.view.Choreographer$CallbackRecord.run:1970
+I/SurfaceView(26778): 214510864 Changes: creating=true format=true size=true visible=true alpha=false hint=false left=true top=true z=false attached=true lifecycleStrategy=false
+W/libc    (26778): Access denied finding property "vendor.perf.ems.egg"
+I/BLASTBufferQueue_Java(26778): new BLASTBufferQueue, mName= cc92d10 SurfaceView[com.example.gemma_chat/com.example.gemma_chat.MainActivity]@0 mNativeObject= 0xb400006f674a5840 caller= android.view.SurfaceView.createBlastSurfaceControls:1878 android.view.SurfaceView.updateSurface:1519 android.view.SurfaceView.lambda$new$0:283 android.view.SurfaceView.$r8$lambda$NfZyM_TG8F8lqzaOVZ7noREFjzU:0 android.view.SurfaceView$$ExternalSyntheticLambda1.onPreDraw:0 android.view.ViewTreeObserver.dispatchOnPreDraw:1295 android.view.ViewRootImpl.performTraversals:5512 android.view.ViewRootImpl.doTraversal:3959 android.view.ViewRootImpl$TraversalRunnable.run:13034 android.view.Choreographer$CallbackRecord.run:1961
+I/BLASTBufferQueue_Java(26778): update, w= 1080 h= 2340 mName = cc92d10 SurfaceView[com.example.gemma_chat/com.example.gemma_chat.MainActivity]@0 mNativeObject= 0xb400006f674a5840 sc.mNativeObject= 0xb400006f27444d10 format= 4 caller= android.view.SurfaceView.createBlastSurfaceControls:1879 android.view.SurfaceView.updateSurface:1519 android.view.SurfaceView.lambda$new$0:283 android.view.SurfaceView.$r8$lambda$NfZyM_TG8F8lqzaOVZ7noREFjzU:0 android.view.SurfaceView$$ExternalSyntheticLambda1.onPreDraw:0 android.view.ViewTreeObserver.dispatchOnPreDraw:1295
+I/SurfaceView(26778): 214510864 Cur surface: Surface(name=null mNativeObject=0)/@0xf41f01e
+I/SV[214510864 MainActivity](26778): pST: sr = Rect(0, 0 - 1080, 2340) sw = 1080 sh = 2340
+D/SurfaceView(26778): 214510864 performSurfaceTransaction RenderWorker position = [0, 0, 1080, 2340] surfaceSize = 1080x2340
+W/libc    (26778): Access denied finding property "vendor.perf.ems.egg"
+I/SV[214510864 MainActivity](26778): updateSurface: mVisible = true mSurface.isValid() = true
+I/SV[214510864 MainActivity](26778): updateSurface: mSurfaceCreated = false surfaceChanged = true visibleChanged = true
+I/SurfaceView(26778): 214510864 visibleChanged -- surfaceCreated
+I/SV[214510864 MainActivity](26778): surfaceCreated 1 #8 io.flutter.embedding.android.FlutterSurfaceView{cc92d10 V.E...... ......ID 0,0-1080,2340}
+E/gralloc4(26778): ERROR: Format allocation info not found for format: 3b
+E/gralloc4(26778): ERROR: Format allocation info not found for format: 0
+E/gralloc4(26778): Invalid base format! req_base_format = 0x0, req_format = 0x3b, type = 0x0
+E/gralloc4(26778): ERROR: Unrecognized and/or unsupported format 0x3b and usage 0xb00
+E/Gralloc4(26778): isSupported(1, 1, 59, 1, ...) failed with 5
+E/GraphicBufferAllocator(26778): Failed to allocate (4 x 4) layerCount 1 format 59 usage b00: 5
+E/AHardwareBuffer(26778): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+E/gralloc4(26778): ERROR: Format allocation info not found for format: 3b
+E/gralloc4(26778): ERROR: Format allocation info not found for format: 0
+E/gralloc4(26778): Invalid base format! req_base_format = 0x0, req_format = 0x3b, type = 0x0
+E/gralloc4(26778): ERROR: Unrecognized and/or unsupported format 0x3b and usage 0xb00
+E/Gralloc4(26778): isSupported(1, 1, 59, 1, ...) failed with 5
+E/GraphicBufferAllocator(26778): Failed to allocate (4 x 4) layerCount 1 format 59 usage b00: 5
+E/AHardwareBuffer(26778): GraphicBuffer(w=4, h=4, lc=1) failed (Unknown error -5), handle=0x0
+W/libc    (26778): Access denied finding property "ro.hardware.vulkan.rotation_sajc_enable"
+I/SurfaceView(26778): 214510864 surfaceChanged -- format=4 w=1080 h=2340
+I/SV[214510864 MainActivity](26778): surfaceChanged (1080,2340) 1 #8 io.flutter.embedding.android.FlutterSurfaceView{cc92d10 V.E...... ......ID 0,0-1080,2340}
+I/SurfaceView(26778): 214510864 surfaceRedrawNeeded
+V/SurfaceView(26778): Layout: x=0 y=0 w=1080 h=2340, frame=Rect(0, 0 - 1080, 2340)
+I/InsetsSourceConsumer(26778): applyRequestedVisibilityToControl: visible=true, type=statusBars, host=com.example.gemma_chat/com.example.gemma_chat.MainActivity
+I/InsetsSourceConsumer(26778): applyRequestedVisibilityToControl: visible=true, type=navigationBars, host=com.example.gemma_chat/com.example.gemma_chat.MainActivity
+D/WindowLayoutComponentImpl(26778): Register WindowLayoutInfoListener on Context=com.example.gemma_chat.MainActivity@1dd98a5, of which baseContext=android.app.ContextImpl@498f02a
+D/FlutterJNI(26778): Sending viewport metrics to the engine.
+I/BLASTBufferQueue(26778): [cc92d10 SurfaceView[com.example.gemma_chat/com.example.gemma_chat.MainActivity]@0#1](f:0,a:0,s:0) onFrameAvailable the first frame is available
+I/SurfaceView(26778): 214510864 finishedDrawing
+D/VRI[MainActivity]@280cb17(26778): Setup new sync=wmsSync-VRI[MainActivity]@280cb17#1
+I/VRI[MainActivity]@280cb17(26778): Creating new active sync group VRI[MainActivity]@280cb17#2
+D/VRI[MainActivity]@280cb17(26778): Draw frame after cancel
+D/VRI[MainActivity]@280cb17(26778): registerCallbacksForSync syncBuffer=false
+D/SurfaceView(26778): 214510864 updateSurfacePosition RenderWorker, frameNr = 1, position = [0, 0, 1080, 2340] surfaceSize = 1080x2340
+I/SV[214510864 MainActivity](26778): uSP: rtp = Rect(0, 0 - 1080, 2340) rtsw = 1080 rtsh = 2340
+I/SV[214510864 MainActivity](26778): onSSPAndSRT: pl = 0 pt = 0 sx = 1.0 sy = 1.0
+I/SV[214510864 MainActivity](26778): aOrMT: VRI[MainActivity]@280cb17 t = android.view.SurfaceControl$Transaction@ade4f6 fN = 1 android.view.SurfaceView.-$$Nest$mapplyOrMergeTransaction:0 android.view.SurfaceView$SurfaceViewPositionUpdateListener.positionChanged:2029 android.graphics.RenderNode$CompositePositionUpdateListener.positionChanged:401
+I/VRI[MainActivity]@280cb17(26778): mWNT: t=0xb400006fe74be170 mBlastBufferQueue=0xb400006f6748c6b0 fn= 1 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.SurfaceView.applyOrMergeTransaction:1960 android.view.SurfaceView.-$$Nest$mapplyOrMergeTransaction:0 android.view.SurfaceView$SurfaceViewPositionUpdateListener.positionChanged:2029
+D/VRI[MainActivity]@280cb17(26778): Received frameDrawingCallback syncResult=0 frameNum=1.
+I/VRI[MainActivity]@280cb17(26778): mWNT: t=0xb400006fe74e3f50 mBlastBufferQueue=0xb400006f6748c6b0 fn= 1 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl$12.onFrameDraw:15561 android.view.ThreadedRenderer$1.onFrameDraw:751 <bottom of call stack>
+I/VRI[MainActivity]@280cb17(26778): Setting up sync and frameCommitCallback
+I/BLASTBufferQueue(26778): [VRI[MainActivity]@280cb17#0](f:0,a:0,s:0) onFrameAvailable the first frame is available
+I/VRI[MainActivity]@280cb17(26778): Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true
+D/HWUI    (26778): CFMS:: SetUp Pid : 26778    Tid : 26800
+D/VRI[MainActivity]@280cb17(26778): reportDrawFinished seqId=0
+D/VRI[MainActivity]@280cb17(26778): mThreadedRenderer.initializeIfNeeded()#2 mSurface={isValid=true 0xb400006e674c2b00}
+D/InputMethodManagerUtils(26778): startInputInner - Id : 0
+I/InputMethodManager(26778): startInputInner - IInputMethodManagerGlobalInvoker.startInputOrWindowGainedFocus
+D/InsetsController(26778): hide(ime())
+I/ImeTracker(26778): com.example.gemma_chat:2bf9748f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+D/InputTransport(26778): Input channel constructed: 'ClientS', fd=175
+I/VRI[MainActivity]@280cb17(26778): call setFrameRateCategory for touch hint category=high hint, reason=touch, vri=VRI[MainActivity]@280cb17
+I/VRI[MainActivity]@280cb17(26778): call setFrameRateCategory for touch hint category=no preference, reason=boost timeout, vri=VRI[MainActivity]@280cb17
+I/VRI[MainActivity]@280cb17(26778): handleAppVisibility mAppVisible = true visible = false
+D/VRI[MainActivity]@280cb17(26778): visibilityChanged oldVisibility=true newVisibility=false
+I/SV[214510864 MainActivity](26778): onWindowVisibilityChanged(8) false io.flutter.embedding.android.FlutterSurfaceView{cc92d10 V.E...... ........ 0,0-1080,2340} of VRI[MainActivity]@280cb17
+I/SurfaceView(26778): 214510864 Changes: creating=false format=false size=false visible=true alpha=false hint=false left=false top=false z=false attached=true lifecycleStrategy=false
+I/SurfaceView(26778): 214510864 Cur surface: Surface(name=null mNativeObject=-5476376672703072288)/@0xf41f01e
+I/SurfaceView(26778): 214510864 surfaceDestroyed
+I/SV[214510864 MainActivity](26778): surfaceDestroyed callback.size 1 #2 io.flutter.embedding.android.FlutterSurfaceView{cc92d10 V.E...... ........ 0,0-1080,2340}
+I/SV[214510864 MainActivity](26778): updateSurface: mVisible = false mSurface.isValid() = true
+I/SV[214510864 MainActivity](26778): releaseSurfaces: viewRoot = VRI[MainActivity]@280cb17
+V/SurfaceView(26778): Layout: x=0 y=0 w=1080 h=2340, frame=Rect(0, 0 - 1080, 2340)
+D/SurfaceView(26778): 107996171 windowPositionLost, frameNr = 0
+D/HWUI    (26778): CacheManager::trimMemory(20)
+I/VRI[MainActivity]@280cb17(26778): Relayout returned: old=(0,0,1080,2340) new=(0,0,1080,2340) relayoutAsync=false req=(1080,2340)8 dur=6 res=0x2 s={false 0x0} ch=true seqId=0
+I/SV[214510864 MainActivity](26778): windowStopped(true) false io.flutter.embedding.android.FlutterSurfaceView{cc92d10 V.E...... ........ 0,0-1080,2340} of VRI[MainActivity]@280cb17
+D/SV[214510864 MainActivity](26778): updateSurface: surface is not valid
+I/SV[214510864 MainActivity](26778): releaseSurfaces: viewRoot = VRI[MainActivity]@280cb17
+D/VRI[MainActivity]@280cb17(26778): applyTransactionOnDraw applyImmediately
+D/SV[214510864 MainActivity](26778): updateSurface: surface is not valid
+I/SV[214510864 MainActivity](26778): releaseSurfaces: viewRoot = VRI[MainActivity]@280cb17
+D/VRI[MainActivity]@280cb17(26778): applyTransactionOnDraw applyImmediately
+D/VRI[MainActivity]@280cb17(26778): Not drawing due to not visible. Reason=!mAppVisible &&!mForceDecorViewVisibility
+D/VRI[MainActivity]@280cb17(26778): Pending transaction will not be applied in sync with adraw due to view not visible
+I/VRI[MainActivity]@280cb17(26778): mWNT: t=0xb400006fe746fe60 mBlastBufferQueue=0xnull fn= 0 HdrRenderState mRenderHdrSdrRatio=1.0 caller= android.view.ViewRootImpl.handleSyncRequestWhenNoAsyncDraw:6812 android.view.ViewRootImpl.performTraversals:5568 android.view.ViewRootImpl.doTraversal:3959
+D/HWUI    (26778): CacheManager::trimMemory(20)
+I/VRI[MainActivity]@280cb17(26778): stopped(true) old = false
+D/VRI[MainActivity]@280cb17(26778): WindowStopped on com.example.gemma_chat/com.example.gemma_chat.MainActivity set to true
+D/HWUI    (26778): CacheManager::trimMemory(20)
+D/SV[214510864 MainActivity](26778): updateSurface: surface is not valid
+I/SV[214510864 MainActivity](26778): releaseSurfaces: viewRoot = VRI[MainActivity]@280cb17
+D/VRI[MainActivity]@280cb17(26778): applyTransactionOnDraw applyImmediately
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=2 newDisplayState=1
+D/SV[214510864 MainActivity](26778): updateSurface: surface is not valid
+I/SV[214510864 MainActivity](26778): releaseSurfaces: viewRoot = VRI[MainActivity]@280cb17
+D/VRI[MainActivity]@280cb17(26778): applyTransactionOnDraw applyImmediately
+I/ImeFocusController(26778): onPreWindowFocus: skipped hasWindowFocus=false mHasImeFocus=true
+I/ImeFocusController(26778): onPostWindowFocus: skipped hasWindowFocus=false mHasImeFocus=true
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=1 newDisplayState=3
+D/SV[214510864 MainActivity](26778): updateSurface: surface is not valid
+I/SV[214510864 MainActivity](26778): releaseSurfaces: viewRoot = VRI[MainActivity]@280cb17
+D/VRI[MainActivity]@280cb17(26778): applyTransactionOnDraw applyImmediately
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=3 newDisplayState=4
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=4 newDisplayState=3
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=3 newDisplayState=4
+
+Flutter run key commands.
+r Hot reload. 🔥🔥🔥
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on SM M356B is available at: http://127.0.0.1:59487/_vEtPOJaMho=/
+The Flutter DevTools debugger and profiler on SM M356B is available at:
+http://127.0.0.1:59487/_vEtPOJaMho=/devtools/?uri=ws://127.0.0.1:59487/_vEtPOJaMho=/ws
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=4 newDisplayState=3
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=3 newDisplayState=4
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=4 newDisplayState=3
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=3 newDisplayState=4
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=4 newDisplayState=3
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=3 newDisplayState=4
+I/VRI[MainActivity]@280cb17(26778): onDisplayChanged oldDisplayState=4 newDisplayState=3
+Lost connection to device.
